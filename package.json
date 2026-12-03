@@ -1,0 +1,23 @@
+{
+  "name": "college-placement-management",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MERN College Placement Management System",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "dev": "concurrently -n server,client -c blue,magenta \"npm run server\" \"npm run client\"",
+    "seed": "npm run seed --prefix server",
+    "seed:demo": "npm run seed:demo --prefix server",
+    "seed:reset": "npm run seed:reset --prefix server",
+    "test:client": "npm test --prefix client",
+    "test:server": "npm run test:smoke --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
