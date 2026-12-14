@@ -306,7 +306,6 @@ Markdown to use: `![Admin dashboard](docs/screenshots/admin-dashboard.png)`
 
 ## 18. Author
 
-**[Your Name]**, [Course], [College Name], [Year]
-Email: [you@example.com] | GitHub: [github.com/your-username] | LinkedIn: [your-profile]
+[Mohammed Ameen Aftab], [BCA], [Presidency College], [2024-2027]
+Email: [mdameenaftab2006@gmail.com] | GitHub: [github.com/MohammedAmeenAftab] | LinkedIn: [linkedin.com/in/mdameenaftab/]
 
-Guide: [Guide's Name]
